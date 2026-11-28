@@ -557,7 +557,8 @@
       "name": "🔞AV-hsckzy_1",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "yutuzy10": {
       "api": "https://yutuzy10.com/api.php/provide/vod",
