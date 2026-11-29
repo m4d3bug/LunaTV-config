@@ -293,7 +293,8 @@
       "api": "https://hsckzy888.com/api.php/provide/vod",
       "name": "🔞黄色资源啊啊",
       "detail": "",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "xiaojizy": {
       "api": "https://api.xiaojizy.live/provide/vod",
@@ -557,8 +558,7 @@
       "name": "🔞AV-hsckzy_1",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
     },
     "yutuzy10": {
       "api": "https://yutuzy10.com/api.php/provide/vod",
@@ -775,7 +775,8 @@
       "name": "🎬TV-ys_cxkjg_cn",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "xjzyapi": {
       "api": "https://api.xjzyapi.com/provide/vod",
