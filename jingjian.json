@@ -203,7 +203,8 @@
       "api": "https://apiyutu.com/api.php/provide/vod",
       "name": "🔞AV-玉兔资源",
       "detail": "https://apiyutu.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "fhapi9": {
       "api": "http://fhapi9.com/api.php/provide/vod",
@@ -233,7 +234,8 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "name": "🔞AV-老色逼资源",
       "detail": "https://apilsbzy1.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "apilj": {
       "api": "https://apilj.com/api.php/provide/vod",
@@ -293,8 +295,7 @@
       "api": "https://hsckzy888.com/api.php/provide/vod",
       "name": "🔞黄色资源啊啊",
       "detail": "",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "xiaojizy": {
       "api": "https://api.xiaojizy.live/provide/vod",
@@ -354,7 +355,8 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "name": "🔞黄色仓库",
       "detail": "hsckzy.xyz",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "dnzzy": {
       "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -384,7 +386,8 @@
       "api": "https://api.souavzyw.net/api.php/provide/vod",
       "name": "🔞AV-souAV资源",
       "detail": "https://api.souavzyw.net",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "xingba222": {
       "api": "https://xingba222.com/api.php/provide/vod",
@@ -558,14 +561,16 @@
       "name": "🔞AV-hsckzy_1",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "yutuzy10": {
       "api": "https://yutuzy10.com/api.php/provide/vod",
       "name": "🔞AV-yutuzy10",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "bycj_rytvapi": {
       "api": "https://bycj.rytvapi.com/api.php/provide/vod",
@@ -621,7 +626,8 @@
       "name": "🎬TV-tv_xmb_app",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "hong_hgyx": {
       "api": "https://hong.hgyx.vip/api.php/provide/vod",
@@ -775,8 +781,7 @@
       "name": "🎬TV-ys_cxkjg_cn",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
     },
     "xjzyapi": {
       "api": "https://api.xjzyapi.com/provide/vod",
