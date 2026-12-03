@@ -369,8 +369,7 @@
       "name": "🎬TV-lzizy1",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
     },
     "ffzyapi_2": {
       "api": "https://cj.ffzyapi.com//api.php/provide/vod",
@@ -391,8 +390,7 @@
       "name": "🎬TV-cmov_cn",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
     },
     "mujiziyuan00": {
       "api": "https://mujiziyuan00.com/api.php/provide/vod",
@@ -439,6 +437,13 @@
     "ys_cxkjg_cn": {
       "api": "https://ys.cxkjg.cn/api/provide/vod",
       "name": "🎬TV-ys_cxkjg_cn",
+      "detail": "",
+      "is_adult": false,
+      "auto_discovered": true
+    },
+    "1080zyku_1": {
+      "api": "https://api.1080zyku.com/inc/apijson.php/provide/vod",
+      "name": "🎬TV-1080zyku_1",
       "detail": "",
       "is_adult": false,
       "auto_discovered": true
