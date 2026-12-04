@@ -509,7 +509,8 @@
       "name": "🎬TV-ffzy",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "madouse_la": {
       "api": "https://madouse.la/api.php/provide/vod",
@@ -544,7 +545,8 @@
       "name": "🎬TV-ffzy1",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "hsckzy_1": {
       "api": "https://hsckzy.vip/api.php/provide/vod",
@@ -748,14 +750,6 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true
-    },
-    "souavzy": {
-      "api": "https://api.souavzy.vip/api.php/provide/vod",
-      "name": "🔞AV-souavzy",
-      "detail": "",
-      "is_adult": true,
-      "auto_discovered": true,
-      "_fails": 1
     },
     "ys_cxkjg_cn": {
       "api": "https://ys.cxkjg.cn/api/provide/vod",
