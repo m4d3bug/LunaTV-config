@@ -146,44 +146,44 @@ https://api.example.workers.dev/?config=1&encode=base58
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-05 07:59 CST）
+## API 状态（最近更新：2026-12-06 07:20 CST）
 
 - 总 API 数量：168
-- 成功 API 数量：109
-- 失败 API 数量：59
+- 成功 API 数量：107
+- 失败 API 数量：61
 - 平均可用率：71.9%
 - 完美可用率（100%）：63 个
 - 高可用率（80%-99%）：57 个
-- 中等可用率（50%-79%）：3 个
-- 低可用率（<50%）：45 个
+- 中等可用率（50%-79%）：4 个
+- 低可用率（<50%）：44 个
 
 <div style="font-size: 11px;">
 
 <!-- API_TABLE_START -->
 | 状态 | API 名称 | API 地址 | 成功次数 | 失败次数 | 可用率 | 连续失败天数 |
 |------|----------|----------|---------:|---------:|-------:|-------------:|
-| ✅ | 🎬TV-1080zyku_1 | https://api.1080zyku.com/inc/apijson.php/provide/vod | 1 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-1080zyku_1 | https://api.1080zyku.com/inc/apijson.php/provide/vod | 2 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-1080资源 | https://api.1080zyku.com/inc/api_mac10.php | 100 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-360zyzz | https://360zyzz.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-bf_xoxowin86cisyap | https://bf.xoxowin86cisyap.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-cdn_dzzyapi | https://cdn.dzzyapi.com/api.php/provide/vod | 78 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-cdn_dzzyapi | https://cdn.dzzyapi.com/api.php/provide/vod | 79 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-CK资源 | https://ckzy.me/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-ffzy5 | https://ffzy5.tv/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-ffzyapi_1 | http://api.ffzyapi.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-ffzyapi_2 | https://cj.ffzyapi.com//api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-hongniuzy2_1 | https://hongniuzy2.com/api.php/provide/vod | 39 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-ffzyapi_2 | https://cj.ffzyapi.com//api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-hongniuzy2_1 | https://hongniuzy2.com/api.php/provide/vod | 40 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-ikun资源 | https://ikunzyapi.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-jjzyapi | https://caiji.jjzyapi.com/api.php/provide/vod | 39 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-jp98 | https://jp98.vip/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-maoyanzy | https://maoyanzy.com/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-mujiziyuan00 | https://mujiziyuan00.com/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-subocj | https://subocj.com/api.php/provide/vod | 50 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-suboziyuan | https://www.suboziyuan.net/api.php/provide/vod | 39 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-jjzyapi | https://caiji.jjzyapi.com/api.php/provide/vod | 40 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-jp98 | https://jp98.vip/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-maoyanzy | https://maoyanzy.com/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-mujiziyuan00 | https://mujiziyuan00.com/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-subocj | https://subocj.com/api.php/provide/vod | 51 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-suboziyuan | https://www.suboziyuan.net/api.php/provide/vod | 40 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-v_hwedding_cn | https://v.hwedding.cn/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-xgzy | https://xgzy.tv/api.php/provide/vod | 85 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-xgzy | https://xgzy.tv/api.php/provide/vod | 86 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-xgzyapi | https://caiji.xgzyapi.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-yonghu_ffzyapi8 | https://yonghu.ffzyapi8.com/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🎬TV-yyzy-tv | https://api.yyzy-tv.vip/inc/apijson.php | 50 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-yonghu_ffzyapi8 | https://yonghu.ffzyapi8.com/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🎬TV-yyzy-tv | https://api.yyzy-tv.vip/inc/apijson.php | 51 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-yzzy-api | https://api.yzzy-api.com/inc/apijson.php | 100 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-暴风资源 | https://bfzyapi.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-电影天堂资源 | http://caiji.dyttzyapi.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
@@ -205,15 +205,15 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | 🔞AV-ckzy_1 | https://www.ckzy.me/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🔞AV-ckzy1 | https://ckzy1.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🔞AV-ckzy1_1 | https://www.ckzy1.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🔞AV-fqzy | https://fqzy.me//api.php/provide/vod | 35 | 0 | 100.0% | 0 |
+| ✅ | 🔞AV-fqzy | https://fqzy.me//api.php/provide/vod | 36 | 0 | 100.0% | 0 |
 | ✅ | 🔞AV-heiapi | https://api.heiapi.cc/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🔞AV-heiliaozyapi_1 | https://heiliaozyapi.com/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🔞AV-juliang | https://api.juliang.live/api/provide/vod | 50 | 0 | 100.0% | 0 |
+| ✅ | 🔞AV-heiliaozyapi_1 | https://heiliaozyapi.com/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🔞AV-juliang | https://api.juliang.live/api/provide/vod | 51 | 0 | 100.0% | 0 |
 | ✅ | 🔞AV-m766 | https://m766.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
-| ✅ | 🔞AV-shayuzy1 | https://shayuzy1.com/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🔞AV-shayuzy5 | https://shayuzy5.com/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🔞AV-xjzyapi | https://api.xjzyapi.com/provide/vod | 35 | 0 | 100.0% | 0 |
-| ✅ | 🔞AV-yuanlib | https://yuanlib.com/api.php/provide/vod | 35 | 0 | 100.0% | 0 |
+| ✅ | 🔞AV-shayuzy1 | https://shayuzy1.com/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🔞AV-shayuzy5 | https://shayuzy5.com/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🔞AV-xjzyapi | https://api.xjzyapi.com/provide/vod | 36 | 0 | 100.0% | 0 |
+| ✅ | 🔞AV-yuanlib | https://yuanlib.com/api.php/provide/vod | 36 | 0 | 100.0% | 0 |
 | ✅ | 🔞AV-乐播资源 | https://lbapi9.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🔞AV-森林资源 | https://slapibf.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🔞AV-番号资源 | http://fhapi9.com/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
@@ -226,8 +226,11 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | 🔞滴滴资源 | https://api.ddapi.cc/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🔞豆豆资源 | https://api.douapi.cc/api.php/provide/vod | 100 | 0 | 100.0% | 0 |
 | ✅ | 🎬TV-360资源 | https://360zy.com/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
+| ✅ | 🎬TV-moduapi | https://caiji.moduapi.cc/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
 | ✅ | 🎬TV-红牛资源 | https://www.hongniuzy2.com/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
 | ✅ | 🎬TV-豪华资源 | https://hhzyapi.com/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
+| ✅ | 🎬TV-魔都资源 | https://www.mdzyapi.com/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
+| ✅ | 🎬极速资源 | https://jszyapi.com/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
 | ✅ | 🎬红牛资源 | https://www.hongniuzy3.com/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
 | ✅ | 🔞AV-91麻豆 | https://91md.me/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
 | ✅ | 🔞AV-zuidapi | https://api.zuidapi.com/api.php/provide/vod | 99 | 1 | 99.0% | 0 |
@@ -236,63 +239,59 @@ https://api.example.workers.dev/?config=1&encode=base58
 | ✅ | 🔞AV-美少女资源 | https://www.msnii.com/api/json.php | 99 | 1 | 99.0% | 0 |
 | ✅ | 🔞AV-香奶儿资源 | https://www.gdlsp.com/api/json.php | 99 | 1 | 99.0% | 0 |
 | ✅ | 🔞AV-黄AV资源 | https://www.pgxdy.com/api/json.php | 99 | 1 | 99.0% | 0 |
-| ✅ | 🎬TV-bycj_rytvapi | https://bycj.rytvapi.com/api.php/provide/vod | 49 | 1 | 98.0% | 0 |
-| ✅ | 🎬TV-moduapi | https://caiji.moduapi.cc/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
+| ✅ | 🎬TV-bycj_rytvapi | https://bycj.rytvapi.com/api.php/provide/vod | 50 | 1 | 98.0% | 0 |
 | ✅ | 🎬TV-虎牙资源 | https://www.huyaapi.com/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
 | ✅ | 🎬TV-金鹰点播 | https://jinyingzy.com/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
-| ✅ | 🎬TV-魔都资源 | https://www.mdzyapi.com/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
-| ✅ | 🎬极速资源 | https://jszyapi.com/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
 | ✅ | 🎬猫眼资源 | https://api.maoyanapi.top/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
 | ✅ | 🎬金鹰资源采集网 | https://jyzyapi.com/provide/vod | 98 | 2 | 98.0% | 0 |
 | ✅ | 🔞AV-JKUN资源 | https://jkunzyapi.com/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
 | ✅ | 🔞AV-zuidazy | http://zuidazy.me/api.php/provide/vod | 98 | 2 | 98.0% | 0 |
-| ✅ | 🔞AV-mgzyapi | https://caiji.mgzyapi.com/api.php/provide/vod | 38 | 1 | 97.4% | 0 |
-| ✅ | 🎬TV-lzizy1 | https://lzizy1.com/api.php/provide/vod | 34 | 1 | 97.1% | 0 |
-| ✅ | 🎬TV-ysxq | https://www.ysxq.cc/api.php/provide/vod | 34 | 1 | 97.1% | 0 |
-| ✅ | 🔞AV-19q | https://19q.cc/api.php/provide/vod | 34 | 1 | 97.1% | 0 |
-| ✅ | 🔞AV-xingba222_1 | https://json.xingba222.com/api.php/provide/vod | 34 | 1 | 97.1% | 0 |
+| ✅ | 🔞AV-mgzyapi | https://caiji.mgzyapi.com/api.php/provide/vod | 39 | 1 | 97.5% | 0 |
+| ✅ | 🎬TV-lzizy1 | https://lzizy1.com/api.php/provide/vod | 35 | 1 | 97.2% | 0 |
+| ✅ | 🔞AV-19q | https://19q.cc/api.php/provide/vod | 35 | 1 | 97.2% | 0 |
+| ✅ | 🔞AV-xingba222_1 | https://json.xingba222.com/api.php/provide/vod | 35 | 1 | 97.2% | 0 |
 | ✅ | 🎬TV-无尽资源 | https://api.wujinapi.com/api.php/provide/vod | 97 | 3 | 97.0% | 0 |
 | ✅ | 🎬TV-速博资源 | https://subocaiji.com/api.php/provide/vod | 97 | 3 | 97.0% | 0 |
 | ✅ | 🎬TV-金鹰资源 | https://jyzyapi.com/api.php/provide/vod | 97 | 3 | 97.0% | 0 |
 | ✅ | 🔞AV-玉兔资源 | https://apiyutu.com/api.php/provide/vod | 97 | 3 | 97.0% | 0 |
-| ✅ | 🔞黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 97 | 3 | 97.0% | 0 |
-| ✅ | 🎬TV-moduzy | https://www.moduzy.com/api.php/provide/vod | 82 | 3 | 96.5% | 0 |
+| ✅ | 🎬TV-moduzy | https://www.moduzy.com/api.php/provide/vod | 83 | 3 | 96.5% | 0 |
 | ✅ | 🎬TV-光速资源 | https://api.guangsuapi.com/api.php/provide/vod | 96 | 4 | 96.0% | 0 |
 | 🔁 | 🎬新浪资源阿 | https://api.xinlangapi.com/xinlangapi.php/provide/vod | 96 | 4 | 96.0% | 0 |
 | 🔁 | 🎬新浪资源阿 | https://api.xinlangapi.com/xinlangapi.php/provide/vod | 96 | 4 | 96.0% | 0 |
 | ✅ | 🔞AV-老色逼资源 | https://apilsbzy1.com/api.php/provide/vod | 96 | 4 | 96.0% | 0 |
+| ❌ | 🔞黄色资源啊啊 | https://hsckzy888.com/api.php/provide/vod | 96 | 4 | 96.0% | 1 |
+| ✅ | 🎬TV-hong_hgyx | https://hong.hgyx.vip/api.php/provide/vod | 38 | 2 | 95.0% | 0 |
 | ✅ | 🎬TV-wujinapi无尽 | https://api.wujinapi.cc/api.php/provide/vod | 95 | 5 | 95.0% | 0 |
 | ✅ | 🎬TV-无尽资源 | https://api.wujinapi.me/api.php/provide/vod | 95 | 5 | 95.0% | 0 |
 | ✅ | 🎬TV-无尽资源 | https://api.wujinapi.net/api.php/provide/vod | 95 | 5 | 95.0% | 0 |
-| ✅ | 🎬TV-hong_hgyx | https://hong.hgyx.vip/api.php/provide/vod | 37 | 2 | 94.9% | 0 |
-| ✅ | 🔞AV-yutuzy10 | https://yutuzy10.com/api.php/provide/vod | 53 | 3 | 94.6% | 0 |
-| ✅ | 🎬TV-zy_jinchanjiexi | https://zy.jinchanjiexi.net/api.php/provide/vod | 34 | 2 | 94.4% | 0 |
-| ✅ | 🎬TV-cmov_cn | https://www.cmov.cn/api.php/provide/vod | 33 | 2 | 94.3% | 0 |
-| ✅ | 🎬TV-ys_cxkjg_cn | https://ys.cxkjg.cn/api/provide/vod | 33 | 2 | 94.3% | 0 |
-| 🚨 | 🔞AV-souAV资源 | https://api.souavzyw.net/api.php/provide/vod | 94 | 6 | 94.0% | 4 |
+| ✅ | 🔞AV-yutuzy10 | https://yutuzy10.com/api.php/provide/vod | 54 | 3 | 94.7% | 0 |
+| ✅ | 🎬TV-zy_jinchanjiexi | https://zy.jinchanjiexi.net/api.php/provide/vod | 35 | 2 | 94.6% | 0 |
+| ✅ | 🎬TV-cmov_cn | https://www.cmov.cn/api.php/provide/vod | 34 | 2 | 94.4% | 0 |
+| ❌ | 🎬TV-ysxq | https://www.ysxq.cc/api.php/provide/vod | 34 | 2 | 94.4% | 1 |
 | ✅ | 🔞AV-鲨鱼资源 | https://shayuapi.com/api.php/provide/vod | 94 | 6 | 94.0% | 0 |
-| ❌ | 🎬TV-ffzy1 | https://ffzy1.tv/api.php/provide/vod | 52 | 4 | 92.9% | 1 |
-| ✅ | 🔞AV-hsckzy_1 | https://hsckzy.vip/api.php/provide/vod | 52 | 4 | 92.9% | 0 |
-| ❌ | 🎬TV-ffzy | https://ffzy.tv/api.php/provide/vod | 91 | 9 | 91.0% | 1 |
+| ✅ | 🎬TV-ffzy1 | https://ffzy1.tv/api.php/provide/vod | 53 | 4 | 93.0% | 0 |
+| 🚨 | 🔞AV-souAV资源 | https://api.souavzyw.net/api.php/provide/vod | 93 | 7 | 93.0% | 5 |
+| ✅ | 🔞AV-杏吧资源 | https://xingba222.com/api.php/provide/vod | 92 | 8 | 92.0% | 0 |
+| ❌ | 🎬TV-ys_cxkjg_cn | https://ys.cxkjg.cn/api/provide/vod | 33 | 3 | 91.7% | 1 |
+| ❌ | 🔞AV-hsckzy_1 | https://hsckzy.vip/api.php/provide/vod | 52 | 5 | 91.2% | 1 |
+| ✅ | 🎬TV-ffzy | https://ffzy.tv/api.php/provide/vod | 91 | 9 | 91.0% | 0 |
 | ✅ | 🎬爱奇艺 | https://iqiyizyapi.com/api.php/provide/vod | 91 | 9 | 91.0% | 0 |
-| ✅ | 🔞AV-杏吧资源 | https://xingba222.com/api.php/provide/vod | 91 | 9 | 91.0% | 0 |
-| ✅ | 🔞性吧资源 | https://xingba111.com/api.php/provide/vod | 90 | 10 | 90.0% | 0 |
-| 🚨 | 🎬TV-tv_xmb_app | https://tv.xmb.app/api.php/provide/vod | 35 | 4 | 89.7% | 4 |
-| ✅ | 🎬TV-jipinvip1 | https://jipinvip1.com/api.php/provide/vod | 30 | 5 | 85.7% | 0 |
-| ✅ | 🔞AV-madouse_la | https://madouse.la/api.php/provide/vod | 83 | 14 | 85.6% | 0 |
+| ✅ | 🔞性吧资源 | https://xingba111.com/api.php/provide/vod | 91 | 9 | 91.0% | 0 |
+| 🚨 | 🎬TV-tv_xmb_app | https://tv.xmb.app/api.php/provide/vod | 35 | 5 | 87.5% | 5 |
+| ✅ | 🎬TV-jipinvip1 | https://jipinvip1.com/api.php/provide/vod | 31 | 5 | 86.1% | 0 |
+| ✅ | 🔞AV-madouse_la | https://madouse.la/api.php/provide/vod | 84 | 14 | 85.7% | 0 |
 | ✅ | 🔞黄色仓库 | https://hsckzy.xyz/api.php/provide/vod | 85 | 15 | 85.0% | 0 |
-| ❌ | 🔞AV-souavzy | https://api.souavzy.vip/api.php/provide/vod | 29 | 6 | 82.9% | 2 |
-| ✅ | 🎬TV-jipinvip | https://jipinvip.com/api.php/provide/vod | 27 | 8 | 77.1% | 0 |
-| 🚨 | 🔞AV-naixxzy_1 | https://naixxzy.com/api.php/provide/vod | 68 | 32 | 68.0% | 32 |
-| 🚨 | 🔞AV-奶香香 | https://Naixxzy.com/api.php/provide/vod | 68 | 32 | 68.0% | 32 |
-| ✅ | 🔞AV-bhziyuan | https://bhziyuan.com/api.php/provide/vod | 49 | 51 | 49.0% | 0 |
-| 🚨 | 🎬TV-zitv | https://www.zitv.cc/api.php/provide/vod | 27 | 70 | 27.8% | 33 |
-| 🚨 | 🔞AV-香蕉资源 | https://www.xiangjiaozyw.com/api.php/provide/vod | 15 | 85 | 15.0% | 74 |
-| 🚨 | 🎬TV-qxzy | https://qxzy.tv/api.php/provide/vod | 5 | 36 | 12.2% | 36 |
-| 🚨 | 🎬TV-gz_ifree_fun | https://gz.ifree.fun/api.php/provide/vod | 10 | 89 | 10.1% | 88 |
-| 🚨 | 🔞细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 8 | 92 | 8.0% | 91 |
-| 🚨 | 🎬TV-飘零资源 | https://p2100.net/api.php/provide/vod | 2 | 98 | 2.0% | 76 |
-| 🚨 | 🔞AV-AIvin | http://lbapiby.com/api.php/provide/vod | 1 | 99 | 1.0% | 99 |
+| 🚨 | 🔞AV-souavzy | https://api.souavzy.vip/api.php/provide/vod | 29 | 7 | 80.6% | 3 |
+| ✅ | 🎬TV-jipinvip | https://jipinvip.com/api.php/provide/vod | 28 | 8 | 77.8% | 0 |
+| 🚨 | 🔞AV-naixxzy_1 | https://naixxzy.com/api.php/provide/vod | 67 | 33 | 67.0% | 33 |
+| 🚨 | 🔞AV-奶香香 | https://Naixxzy.com/api.php/provide/vod | 67 | 33 | 67.0% | 33 |
+| ✅ | 🔞AV-bhziyuan | https://bhziyuan.com/api.php/provide/vod | 50 | 50 | 50.0% | 0 |
+| 🚨 | 🎬TV-zitv | https://www.zitv.cc/api.php/provide/vod | 27 | 71 | 27.6% | 34 |
+| 🚨 | 🔞AV-香蕉资源 | https://www.xiangjiaozyw.com/api.php/provide/vod | 15 | 85 | 15.0% | 75 |
+| 🚨 | 🎬TV-qxzy | https://qxzy.tv/api.php/provide/vod | 5 | 37 | 11.9% | 37 |
+| 🚨 | 🎬TV-gz_ifree_fun | https://gz.ifree.fun/api.php/provide/vod | 10 | 90 | 10.0% | 89 |
+| 🚨 | 🔞细胞采集黄色 | https://www.xxibaozyw.com/api.php/provide/vod | 8 | 92 | 8.0% | 92 |
+| 🚨 | 🎬TV-飘零资源 | https://p2100.net/api.php/provide/vod | 2 | 98 | 2.0% | 77 |
 | 🚨 | 🎬TV-16_yun89 | https://16.yun89.top/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬TV-45_150_227_216 | http://45.150.227.216:6543/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬TV-98zy | https://98zy.vip/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
@@ -300,7 +299,7 @@ https://api.example.workers.dev/?config=1&encode=base58
 | 🚨 | 🎬TV-l_hhhj_1 | http://l.hhhj.top/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬TV-semaozy_1 | https://caiji.semaozy.net/inc/apijson_vod.php | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬TV-wwzy_1 | https://www.wwzy.tv/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
-| 🚨 | 🎬TV-zy_xiaomaomi | https://zy.xiaomaomi.cc/api.php/provide/vod | 0 | 97 | 0.0% | 97 |
+| 🚨 | 🎬TV-zy_xiaomaomi | https://zy.xiaomaomi.cc/api.php/provide/vod | 0 | 98 | 0.0% | 98 |
 | 🚨 | 🎬TV-丫丫点播 | https://cj.yayazy.net/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬TV-卧龙点播 | https://collect.wolongzyw.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬TV-卧龙资源 | https://collect.wolongzy.cc/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
@@ -319,6 +318,7 @@ https://api.example.workers.dev/?config=1&encode=base58
 | 🚨 | 🎬TV-闪电资源 | https://sdzyapi.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬索尼-闪电资源 | https://xsd.sdzyapi.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🎬豆瓣资源 | https://caiji.dbzy5.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
+| 🚨 | 🔞AV-AIvin | http://lbapiby.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🔞AV-aosikazy | https://aosikazy.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🔞AV-aosikazy1 | https://aosikazy1.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
 | 🚨 | 🔞AV-aosikazy2 | https://aosikazy2.com/api.php/provide/vod | 0 | 100 | 0.0% | 100 |
