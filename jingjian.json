@@ -203,7 +203,8 @@
       "api": "https://apiyutu.com/api.php/provide/vod",
       "name": "🔞AV-玉兔资源",
       "detail": "https://apiyutu.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "fhapi9": {
       "api": "http://fhapi9.com/api.php/provide/vod",
@@ -233,7 +234,8 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "name": "🔞AV-老色逼资源",
       "detail": "https://apilsbzy1.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "apilj": {
       "api": "https://apilj.com/api.php/provide/vod",
@@ -353,8 +355,7 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "name": "🔞黄色仓库",
       "detail": "hsckzy.xyz",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "dnzzy": {
       "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -510,8 +511,7 @@
       "name": "🎬TV-ffzy",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
     },
     "madouse_la": {
       "api": "https://madouse.la/api.php/provide/vod",
@@ -546,15 +546,22 @@
       "name": "🎬TV-ffzy1",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
+    },
+    "hsckzy_1": {
+      "api": "https://hsckzy.vip/api.php/provide/vod",
+      "name": "🔞AV-hsckzy_1",
+      "detail": "",
+      "is_adult": true,
+      "auto_discovered": true
     },
     "yutuzy10": {
       "api": "https://yutuzy10.com/api.php/provide/vod",
       "name": "🔞AV-yutuzy10",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "bycj_rytvapi": {
       "api": "https://bycj.rytvapi.com/api.php/provide/vod",
@@ -652,7 +659,8 @@
       "name": "🎬TV-cmov_cn",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "19q": {
       "api": "https://19q.cc/api.php/provide/vod",
