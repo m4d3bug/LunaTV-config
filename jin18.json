@@ -432,7 +432,8 @@
       "name": "🎬TV-ys_cxkjg_cn",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "1080zyku_1": {
       "api": "https://api.1080zyku.com/inc/apijson.php/provide/vod",
