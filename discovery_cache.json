@@ -156,75 +156,6 @@
     "https://74.62.212.118.adsl-pool.jx.chinaunicom.com/inc/apijson.php": {
       "time": 1796885972778
     },
-    "https://zzdj.cc/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://leshizyapi.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://m3u8.songshuzy.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://maoyanapi.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://www.okcj.site/api/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://app.feiyu5.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://速影128.xyz/inc/apijson.php": {
-      "time": 1796324108415
-    },
-    "https://m.7777688.com/inc/apijson.php": {
-      "time": 1796324108415
-    },
-    "https://kudouzy.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://www.188zy.org/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://cjhwba.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://www.feisuzyapi.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://api.tiankongapi.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://www.ddzyz1.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://175.178.7.35:2020/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://vipdytv.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://www.39kan.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://www.zzrhgg.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://www.mbomovie.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://example.com/api.php/provide/vod&#10;https://example.org/inc/apijson.php": {
-      "time": 1796324108415
-    },
-    "https://cj.apiabzy.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
-    "https://caiji.naichaapi.com/inc/apijson_vod.php": {
-      "time": 1796324108415
-    },
-    "https://www.ylzy1.com/api.php/provide/vod": {
-      "time": 1796324108415
-    },
     "https://api.nguonphim.tv/api.php/provide/vod": {
       "time": 1796428737436
     },
@@ -338,7 +269,13 @@
     },
     "https://api.iku.cool/api.php/provide/vod": {
       "time": 1796784424210
+    },
+    "https://a.jinoo.ccwu.cc/api.php/provide/vod": {
+      "time": 1796978146904
+    },
+    "https://a.jinoo.ccwu.cc/inc/apijson.php": {
+      "time": 1796978146904
     }
   },
-  "lastRun": "2026-12-10T06:59:51.228Z"
+  "lastRun": "2026-12-11T08:35:54.316Z"
 }
