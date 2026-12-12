@@ -293,7 +293,8 @@
       "api": "https://hsckzy888.com/api.php/provide/vod",
       "name": "🔞黄色资源啊啊",
       "detail": "",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "xiaojizy": {
       "api": "https://api.xiaojizy.live/provide/vod",
@@ -353,7 +354,8 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "name": "🔞黄色仓库",
       "detail": "hsckzy.xyz",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "dnzzy": {
       "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -551,7 +553,8 @@
       "name": "🔞AV-hsckzy_1",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "yutuzy10": {
       "api": "https://yutuzy10.com/api.php/provide/vod",
@@ -738,6 +741,13 @@
     "shayuzy5": {
       "api": "https://shayuzy5.com/api.php/provide/vod",
       "name": "🔞AV-shayuzy5",
+      "detail": "",
+      "is_adult": true,
+      "auto_discovered": true
+    },
+    "souavzy": {
+      "api": "https://api.souavzy.vip/api.php/provide/vod",
+      "name": "🔞AV-souavzy",
       "detail": "",
       "is_adult": true,
       "auto_discovered": true

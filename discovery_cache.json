@@ -76,10 +76,10 @@
       "time": 1796885972778
     },
     "https://help.m766.com/api.php/provide/vod": {
-      "time": 1796428737436
+      "time": 1797065511641
     },
     "https://help.m766.com/inc/apijson.php": {
-      "time": 1796428737436
+      "time": 1797065511641
     },
     "https://176.113.70.198.static.xtom.com/api.php/provide/vod": {
       "time": 1796784424210
@@ -133,16 +133,16 @@
       "time": 1796512791807
     },
     "https://www.7-kk.com/api.php/provide/vod": {
-      "time": 1796428737436
+      "time": 1797065511641
     },
     "https://www.7-kk.com/inc/apijson.php": {
-      "time": 1796428737436
+      "time": 1797065511641
     },
     "https://7-kk.com/api.php/provide/vod": {
-      "time": 1796428737436
+      "time": 1797065511641
     },
     "https://7-kk.com/inc/apijson.php": {
-      "time": 1796428737436
+      "time": 1797065511641
     },
     "https://239.215.137.122.adsl-pool.jlccptt.net.cn/api.php/provide/vod": {
       "time": 1796512791807
@@ -155,15 +155,6 @@
     },
     "https://74.62.212.118.adsl-pool.jx.chinaunicom.com/inc/apijson.php": {
       "time": 1796885972778
-    },
-    "https://api.nguonphim.tv/api.php/provide/vod": {
-      "time": 1796428737436
-    },
-    "https://www.aitee.cc/api.php/provide/vod": {
-      "time": 1796428737436
-    },
-    "https://124.222.83.15:88/api.php/provide/vod": {
-      "time": 1796428737436
     },
     "https://example.com/api.php/provide/vod": {
       "time": 1796784424210
@@ -277,5 +268,5 @@
       "time": 1796978146904
     }
   },
-  "lastRun": "2026-12-11T08:35:54.316Z"
+  "lastRun": "2026-12-12T08:52:01.235Z"
 }
