@@ -362,7 +362,8 @@
       "name": "🎬TV-zy_jinchanjiexi",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "lzizy1": {
       "api": "https://lzizy1.com/api.php/provide/vod",
@@ -384,14 +385,6 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true
-    },
-    "cmov_cn": {
-      "api": "https://www.cmov.cn/api.php/provide/vod",
-      "name": "🎬TV-cmov_cn",
-      "detail": "",
-      "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
     },
     "mujiziyuan00": {
       "api": "https://mujiziyuan00.com/api.php/provide/vod",
