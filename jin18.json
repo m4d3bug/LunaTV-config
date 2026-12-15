@@ -348,7 +348,8 @@
       "name": "🎬TV-hong_hgyx",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "hongniuzy2_1": {
       "api": "https://hongniuzy2.com/api.php/provide/vod",
@@ -356,14 +357,6 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true
-    },
-    "zy_jinchanjiexi": {
-      "api": "https://zy.jinchanjiexi.net/api.php/provide/vod",
-      "name": "🎬TV-zy_jinchanjiexi",
-      "detail": "",
-      "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
     },
     "lzizy1": {
       "api": "https://lzizy1.com/api.php/provide/vod",
