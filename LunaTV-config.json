@@ -54,7 +54,7 @@
       "name": "🎬TV-丫丫点播",
       "detail": "https://cj.yayazy.net",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "guangsuapi": {
@@ -68,7 +68,7 @@
       "name": "🎬TV-卧龙点播",
       "detail": "https://collect.wolongzyw.com",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "wolongzy_cc": {
@@ -76,7 +76,7 @@
       "name": "🎬TV-卧龙资源",
       "detail": "",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "wolongzyw_com": {
@@ -84,7 +84,7 @@
       "name": "🎬TV-卧龙资源",
       "detail": "https://wolongzyw.com",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "tyyszy": {
@@ -92,7 +92,7 @@
       "name": "🎬TV-天涯资源",
       "detail": "https://tyyszy.com",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "rycjapi": {
@@ -130,7 +130,7 @@
       "name": "🎬TV-旺旺短剧",
       "detail": "https://wwzy.tv",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "wwzy_api": {
@@ -138,7 +138,7 @@
       "name": "🎬TV-旺旺资源",
       "detail": "https://api.wwzy.tv",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "bfzyapi": {
@@ -164,7 +164,7 @@
       "name": "🎬TV-樱花资源",
       "detail": "",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "yparse": {
@@ -172,7 +172,7 @@
       "name": "🎬TV-步步高资源",
       "detail": "",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "niuniuzy": {
@@ -180,7 +180,7 @@
       "name": "🎬TV-牛牛点播",
       "detail": "https://api.niuniuzy.me",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "dyttzyapi": {
@@ -194,7 +194,7 @@
       "name": "🔞AV-百万资源",
       "detail": "https://api.bwzyz.com",
       "is_adult": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "apibdzy": {
@@ -202,7 +202,7 @@
       "name": "🎬TV-百度云资源",
       "detail": "https://api.apibdzy.com",
       "is_adult": false,
-      "_fails": 120,
+      "_fails": 121,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "1080zyku_json": {
@@ -216,7 +216,7 @@
       "name": "🎬TV-索尼资源",
       "detail": "",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "hongniuzy2": {
@@ -230,7 +230,7 @@
       "name": "🎬TV-茅台资源",
       "detail": "https://caiji.maotaizy.cc",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "huyaapi": {
@@ -244,7 +244,7 @@
       "name": "🎬TV-豆瓣资源",
       "detail": "https://dbzy.tv",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "hhzyapi": {
@@ -282,7 +282,7 @@
       "name": "🎬TV-闪电资源",
       "detail": "https://sdzyapi.com",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "ffzyapi": {
@@ -296,7 +296,7 @@
       "name": "🎬TV-飘零资源",
       "detail": "https://p2100.net",
       "is_adult": false,
-      "_fails": 87,
+      "_fails": 88,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "mdzyapi": {
@@ -316,7 +316,7 @@
       "name": "🔞AV-AIvin",
       "detail": "",
       "is_adult": true,
-      "_fails": 110,
+      "_fails": 111,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "jkunzyapi": {
@@ -336,7 +336,7 @@
       "name": "🔞AV-奶香香",
       "detail": "https://Naixxzy.com",
       "is_adult": true,
-      "_fails": 43,
+      "_fails": 44,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "slapibf": {
@@ -349,8 +349,7 @@
       "api": "https://www.xrbsp.com/api/json.php",
       "name": "🔞AV-淫水机资源",
       "detail": "https://www.xrbsp.com",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "apiyutu": {
       "api": "https://apiyutu.com/api.php/provide/vod",
@@ -368,8 +367,7 @@
       "api": "https://www.kxgav.com/api/json.php",
       "name": "🔞AV-白嫖资源",
       "detail": "https://www.kxgav.com",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "jingpinx": {
       "api": "https://www.jingpinx.com/api.php/provide/vod",
@@ -381,8 +379,7 @@
       "api": "https://www.msnii.com/api/json.php",
       "name": "🔞AV-美少女资源",
       "detail": "https://www.msnii.com",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "apilsbzy1": {
       "api": "https://apilsbzy1.com/api.php/provide/vod",
@@ -400,8 +397,7 @@
       "api": "https://www.gdlsp.com/api/json.php",
       "name": "🔞AV-香奶儿资源",
       "detail": "https://www.gdlsp.com",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "shayuapi": {
       "api": "https://shayuapi.com/api.php/provide/vod",
@@ -413,8 +409,7 @@
       "api": "https://www.pgxdy.com/api/json.php",
       "name": "🔞AV-黄AV资源",
       "detail": "https://www.pgxdy.com",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "ffzynew": {
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
@@ -445,7 +440,7 @@
       "name": "🎬索尼-闪电资源",
       "detail": "",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "jyzyapi_provide": {
@@ -477,7 +472,7 @@
       "name": "🔞细胞采集黄色",
       "detail": "",
       "is_adult": true,
-      "_fails": 102,
+      "_fails": 103,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "aqyzy": {
@@ -491,7 +486,7 @@
       "name": "🎬豆瓣资源",
       "detail": "dbzy.tv",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "myzy": {
@@ -534,8 +529,7 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "name": "🔞黄色仓库",
       "detail": "hsckzy.xyz",
-      "is_adult": true,
-      "_fails": 1
+      "is_adult": true
     },
     "dnzzy": {
       "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -560,7 +554,7 @@
       "name": "🎬TV-金蝉影视",
       "detail": "https://zy.jinchancaiji.com",
       "is_adult": false,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "heiliaozyapi": {
@@ -574,7 +568,7 @@
       "name": "🔞AV-色猫资源",
       "detail": "https://caiji.semaozy.net",
       "is_adult": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "siwazyw": {
@@ -582,7 +576,7 @@
       "name": "🔞AV-丝袜资源",
       "detail": "https://siwazyw.tv",
       "is_adult": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "souavzyw": {
@@ -590,7 +584,7 @@
       "name": "🔞AV-souAV资源",
       "detail": "https://api.souavzyw.net",
       "is_adult": true,
-      "_fails": 15,
+      "_fails": 16,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "vnzyz": {
@@ -598,7 +592,7 @@
       "name": "🔞AV-VN资源",
       "detail": "https://vnzyz.com",
       "is_adult": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "xiangjiaozyw": {
@@ -606,7 +600,7 @@
       "name": "🔞AV-香蕉资源",
       "detail": "https://www.xiangjiaozyw.com",
       "is_adult": true,
-      "_fails": 85,
+      "_fails": 86,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "xingba222": {
@@ -628,7 +622,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "l_hhhj": {
@@ -637,7 +631,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "l_hhhj_1": {
@@ -646,7 +640,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "cai_8810vip": {
@@ -669,7 +663,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "v_hwedding_cn": {
@@ -685,7 +679,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "bwzy": {
@@ -694,7 +688,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 115,
+      "_fails": 116,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "bwzy_1": {
@@ -703,7 +697,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 115,
+      "_fails": 116,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "bhziyuan": {
@@ -719,7 +713,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "ckzy_1": {
@@ -735,7 +729,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "m766": {
@@ -751,7 +745,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 115,
+      "_fails": 116,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "16_yun89": {
@@ -760,7 +754,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "aosikazy1": {
@@ -769,7 +763,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "360zyzz": {
@@ -813,7 +807,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "wwzy_1": {
@@ -822,7 +816,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 121,
+      "_fails": 122,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "ckzy1": {
@@ -866,7 +860,7 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true,
-      "_fails": 43,
+      "_fails": 44,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "ffzy": {
@@ -882,7 +876,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 99,
+      "_fails": 100,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "zitv": {
@@ -891,7 +885,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 44,
+      "_fails": 45,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "zy_xiaomaomi": {
@@ -900,7 +894,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 108,
+      "_fails": 109,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "madouse_la": {
@@ -986,7 +980,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 47,
+      "_fails": 48,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "suboziyuan": {
@@ -1016,7 +1010,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 15,
+      "_fails": 16,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "hong_hgyx": {
@@ -1025,7 +1019,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 2,
+      "_fails": 3,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "hongniuzy2_1": {
@@ -1041,7 +1035,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 3,
+      "_fails": 4,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "lzizy1": {
@@ -1071,7 +1065,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 4,
+      "_fails": 5,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "19q": {
@@ -1101,7 +1095,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 11,
+      "_fails": 12,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "yuanlib": {
@@ -1180,7 +1174,7 @@
       "detail": "",
       "is_adult": false,
       "auto_discovered": true,
-      "_fails": 7,
+      "_fails": 8,
       "_comment": "自动剔除：连续2次测活失败"
     },
     "xjzyapi": {
