@@ -343,14 +343,6 @@
       "is_adult": false,
       "auto_discovered": true
     },
-    "hong_hgyx": {
-      "api": "https://hong.hgyx.vip/api.php/provide/vod",
-      "name": "🎬TV-hong_hgyx",
-      "detail": "",
-      "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
-    },
     "hongniuzy2_1": {
       "api": "https://hongniuzy2.com/api.php/provide/vod",
       "name": "🎬TV-hongniuzy2_1",

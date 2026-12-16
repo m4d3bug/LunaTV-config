@@ -197,7 +197,8 @@
       "api": "https://www.xrbsp.com/api/json.php",
       "name": "🔞AV-淫水机资源",
       "detail": "https://www.xrbsp.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "apiyutu": {
       "api": "https://apiyutu.com/api.php/provide/vod",
@@ -215,7 +216,8 @@
       "api": "https://www.kxgav.com/api/json.php",
       "name": "🔞AV-白嫖资源",
       "detail": "https://www.kxgav.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "jingpinx": {
       "api": "https://www.jingpinx.com/api.php/provide/vod",
@@ -227,7 +229,8 @@
       "api": "https://www.msnii.com/api/json.php",
       "name": "🔞AV-美少女资源",
       "detail": "https://www.msnii.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "apilsbzy1": {
       "api": "https://apilsbzy1.com/api.php/provide/vod",
@@ -245,7 +248,8 @@
       "api": "https://www.gdlsp.com/api/json.php",
       "name": "🔞AV-香奶儿资源",
       "detail": "https://www.gdlsp.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "shayuapi": {
       "api": "https://shayuapi.com/api.php/provide/vod",
@@ -257,7 +261,8 @@
       "api": "https://www.pgxdy.com/api/json.php",
       "name": "🔞AV-黄AV资源",
       "detail": "https://www.pgxdy.com",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "ffzynew": {
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
@@ -353,7 +358,8 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "name": "🔞黄色仓库",
       "detail": "hsckzy.xyz",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "dnzzy": {
       "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -608,14 +614,6 @@
       "detail": "",
       "is_adult": true,
       "auto_discovered": true
-    },
-    "hong_hgyx": {
-      "api": "https://hong.hgyx.vip/api.php/provide/vod",
-      "name": "🎬TV-hong_hgyx",
-      "detail": "",
-      "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
     },
     "hongniuzy2_1": {
       "api": "https://hongniuzy2.com/api.php/provide/vod",
