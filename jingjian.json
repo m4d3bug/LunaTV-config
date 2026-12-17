@@ -637,6 +637,13 @@
       "is_adult": false,
       "auto_discovered": true
     },
+    "cmov_cn": {
+      "api": "https://www.cmov.cn/api.php/provide/vod",
+      "name": "🎬TV-cmov_cn",
+      "detail": "",
+      "is_adult": false,
+      "auto_discovered": true
+    },
     "19q": {
       "api": "https://19q.cc/api.php/provide/vod",
       "name": "🔞AV-19q",
@@ -726,7 +733,8 @@
       "name": "🔞AV-souavzy",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "xjzyapi": {
       "api": "https://api.xjzyapi.com/provide/vod",
