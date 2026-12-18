@@ -255,12 +255,6 @@
     "https://api.iku.cool/api.php/provide/vod": {
       "time": 1797408392136
     },
-    "https://a.jinoo.ccwu.cc/api.php/provide/vod": {
-      "time": 1796978146904
-    },
-    "https://a.jinoo.ccwu.cc/inc/apijson.php": {
-      "time": 1796978146904
-    },
     "https://115-126-50-168.static.hkt.cc/api.php/provide/vod": {
       "time": 1797340939894
     },
@@ -268,5 +262,5 @@
       "time": 1797340939894
     }
   },
-  "lastRun": "2026-12-17T21:23:08.123Z"
+  "lastRun": "2026-12-18T21:14:59.361Z"
 }
