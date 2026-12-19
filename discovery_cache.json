@@ -76,10 +76,10 @@
       "time": 1797542568158
     },
     "https://help.m766.com/api.php/provide/vod": {
-      "time": 1797065511641
+      "time": 1797711738689
     },
     "https://help.m766.com/inc/apijson.php": {
-      "time": 1797065511641
+      "time": 1797711738689
     },
     "https://176.113.70.198.static.xtom.com/api.php/provide/vod": {
       "time": 1797408392136
@@ -127,16 +127,16 @@
       "time": 1797144959217
     },
     "https://www.7-kk.com/api.php/provide/vod": {
-      "time": 1797065511641
+      "time": 1797711738689
     },
     "https://www.7-kk.com/inc/apijson.php": {
-      "time": 1797065511641
+      "time": 1797711738689
     },
     "https://7-kk.com/api.php/provide/vod": {
-      "time": 1797065511641
+      "time": 1797711738689
     },
     "https://7-kk.com/inc/apijson.php": {
-      "time": 1797065511641
+      "time": 1797711738689
     },
     "https://239.215.137.122.adsl-pool.jlccptt.net.cn/api.php/provide/vod": {
       "time": 1797144959217
@@ -262,5 +262,5 @@
       "time": 1797340939894
     }
   },
-  "lastRun": "2026-12-18T21:14:59.361Z"
+  "lastRun": "2026-12-19T20:22:29.683Z"
 }
