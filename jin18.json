@@ -53,7 +53,8 @@
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "name": "🎬TV-如意资源",
       "detail": "",
-      "is_adult": false
+      "is_adult": false,
+      "_fails": 1
     },
     "xinlangapi": {
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
