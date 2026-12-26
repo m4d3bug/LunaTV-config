@@ -299,7 +299,8 @@
       "api": "https://api.xiaojizy.live/provide/vod",
       "name": "🔞小鸡资源",
       "detail": "",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "xinlangapi_provide": {
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
@@ -713,7 +714,8 @@
       "name": "🔞AV-xjzyapi",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "1080zyku_1": {
       "api": "https://api.1080zyku.com/inc/apijson.php/provide/vod",

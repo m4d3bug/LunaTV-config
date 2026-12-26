@@ -76,10 +76,10 @@
       "time": 1798149861435
     },
     "https://help.m766.com/api.php/provide/vod": {
-      "time": 1797711738689
+      "time": 1798318768690
     },
     "https://help.m766.com/inc/apijson.php": {
-      "time": 1797711738689
+      "time": 1798318768690
     },
     "https://176.113.70.198.static.xtom.com/api.php/provide/vod": {
       "time": 1798063213324
@@ -127,16 +127,16 @@
       "time": 1797799026873
     },
     "https://www.7-kk.com/api.php/provide/vod": {
-      "time": 1797711738689
+      "time": 1798318768690
     },
     "https://www.7-kk.com/inc/apijson.php": {
-      "time": 1797711738689
+      "time": 1798318768690
     },
     "https://7-kk.com/api.php/provide/vod": {
-      "time": 1797711738689
+      "time": 1798318768690
     },
     "https://7-kk.com/inc/apijson.php": {
-      "time": 1797711738689
+      "time": 1798318768690
     },
     "https://239.215.137.122.adsl-pool.jlccptt.net.cn/api.php/provide/vod": {
       "time": 1797799026873
@@ -266,7 +266,13 @@
     },
     "https://153.224.212.35.bc.googleusercontent.com/inc/apijson.php": {
       "time": 1797799026873
+    },
+    "https://42.31.195.113.adsl-pool.jx.chinaunicom.com/api.php/provide/vod": {
+      "time": 1798318768690
+    },
+    "https://42.31.195.113.adsl-pool.jx.chinaunicom.com/inc/apijson.php": {
+      "time": 1798318768690
     }
   },
-  "lastRun": "2026-12-25T22:00:04.521Z"
+  "lastRun": "2026-12-26T20:59:44.123Z"
 }
