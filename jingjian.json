@@ -657,7 +657,8 @@
       "name": "🎬TV-jipinvip1",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "xingba222_1": {
       "api": "https://json.xingba222.com/api.php/provide/vod",
@@ -671,7 +672,8 @@
       "name": "🎬TV-jipinvip",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "shayuzy1": {
       "api": "https://shayuzy1.com/api.php/provide/vod",
