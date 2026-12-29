@@ -299,7 +299,8 @@
       "api": "https://api.xiaojizy.live/provide/vod",
       "name": "🔞小鸡资源",
       "detail": "",
-      "is_adult": true
+      "is_adult": true,
+      "_fails": 1
     },
     "xinlangapi_provide": {
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
@@ -657,8 +658,7 @@
       "name": "🎬TV-jipinvip1",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
     },
     "xingba222_1": {
       "api": "https://json.xingba222.com/api.php/provide/vod",
@@ -672,8 +672,7 @@
       "name": "🎬TV-jipinvip",
       "detail": "",
       "is_adult": false,
-      "auto_discovered": true,
-      "_fails": 1
+      "auto_discovered": true
     },
     "shayuzy1": {
       "api": "https://shayuzy1.com/api.php/provide/vod",
@@ -715,7 +714,8 @@
       "name": "🔞AV-xjzyapi",
       "detail": "",
       "is_adult": true,
-      "auto_discovered": true
+      "auto_discovered": true,
+      "_fails": 1
     },
     "1080zyku_1": {
       "api": "https://api.1080zyku.com/inc/apijson.php/provide/vod",
