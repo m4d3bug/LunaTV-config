@@ -187,6 +187,12 @@
       "detail": "https://iqiyizyapi.com",
       "is_adult": false
     },
+    "myzy": {
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "name": "🎬猫眼资源",
+      "detail": "https://www.maoyanzy.com",
+      "is_adult": false
+    },
     "lzcaiji": {
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "name": "🎬量子资源",
@@ -396,6 +402,13 @@
     "jp98": {
       "api": "https://jp98.vip/api.php/provide/vod",
       "name": "🎬TV-jp98",
+      "detail": "",
+      "is_adult": false,
+      "auto_discovered": true
+    },
+    "maoyanzy": {
+      "api": "https://maoyanzy.com/api.php/provide/vod",
+      "name": "🎬TV-maoyanzy",
       "detail": "",
       "is_adult": false,
       "auto_discovered": true
